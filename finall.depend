@@ -1,0 +1,49 @@
+# depslib dependency file v1.0
+1766894334 source:c:\users\farah elsaid\desktop\farah\college\term 3\prog 1\project\finall\banksystem.c
+	"BANK.h"
+
+1766878367 c:\users\farah elsaid\desktop\farah\college\term 3\prog 1\project\finall\bank.h
+	<stdio.h>
+	<stdlib.h>
+	<string.h>
+	<ctype.h>
+	<time.h>
+	<windows.h>
+
+1766872268 source:c:\users\farah elsaid\desktop\farah\college\term 3\prog 1\project\finall\main.c
+	<stdio.h>
+	<stdlib.h>
+	<Bank.h>
+
+1766871091 source:c:\users\admin\desktop\prog sf\finall\finall\banksystem.c
+	"BANK.h"
+
+1766871710 c:\users\admin\desktop\prog sf\finall\finall\bank.h
+	<stdio.h>
+	<stdlib.h>
+	<string.h>
+	<ctype.h>
+	<time.h>
+	<windows.h>
+
+1766858494 source:c:\users\admin\desktop\prog sf\finall\finall\main.c
+	<stdio.h>
+	<stdlib.h>
+	<Bank.h>
+
+1766872268 source:c:\users\farah elsaid\desktop\finall(amr test)\finall\finall\main.c
+	<stdio.h>
+	<stdlib.h>
+	<Bank.h>
+
+1766878367 c:\users\farah elsaid\desktop\finall(amr test)\finall\finall\bank.h
+	<stdio.h>
+	<stdlib.h>
+	<string.h>
+	<ctype.h>
+	<time.h>
+	<windows.h>
+
+1766889082 source:c:\users\farah elsaid\desktop\finall(amr test)\finall\finall\banksystem.c
+	"BANK.h"
+
